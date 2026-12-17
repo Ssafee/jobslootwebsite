@@ -107,6 +107,8 @@ h1 em, h2 em { font: inherit; color: var(--accent); }
 .platforms .button { margin-top: auto; }
 .platforms small { padding-top: .55rem; color: var(--body); font-size: .875rem; }
 .site-footer { gap: 1rem; padding-block: 1.75rem; }
+.site-footer .credit { flex-basis: 100%; margin: 0; color: var(--body); font-size: .9rem; }
+.site-footer .credit a { font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
 .site-footer nav { flex-wrap: wrap; justify-content: start; column-gap: 1.3rem; row-gap: 0; }
 .site-footer nav a { font-size: .95rem; }
 .site-footer [aria-current] { text-decoration: underline; }

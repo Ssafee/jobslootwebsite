@@ -28,6 +28,7 @@
         <?php endforeach ?>
         <a href="mailto:support@jobsloot.com">Contact support</a>
     </nav>
+    <p class="credit">Developed by <a href="https://360applications.com/" rel="noopener noreferrer">360 Applications</a></p>
 </footer>
 </body>
 </html>
